@@ -1,0 +1,23 @@
+# Environments & Secrets
+.env
+*.env
+.env.local
+
+# Virtual Environment
+venv/
+ENV/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Databases & Logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store

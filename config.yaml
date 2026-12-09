@@ -1,0 +1,31 @@
+# BTC 15-Minute Prediction System Configuration
+
+bot:
+  name: "BTC 15m Predictor Bot"
+  version: "1.0.0"
+  paper_trading: true
+  time_zone: "America/Port_of_Spain"  # UTC-4 (Trinidad)
+
+trading:
+  bankroll_usd: 500.0
+  stake_pct: 0.01          # 1% per bet
+  max_stake_pct: 0.02      # 2% hard cap
+  daily_loss_limit_usd: 50.0
+  min_edge_threshold: 0.05 # 5 percentage points
+  min_confidence: "Medium" # Minimum confidence to send alert (Low, Medium, High)
+
+binance:
+  symbol: "BTCUSDT"
+  large_trade_threshold_usd: 250000.0
+
+polymarket:
+  search_query: "BTC"
+  target_interval_minutes: 15
+
+scoring_weights:
+  book_imbalance: 0.20
+  taker_flow: 0.25
+  momentum: 0.15
+  funding_oi: 0.15
+  whale_activity: 0.15
+  news_sentiment: 0.10
